@@ -2,7 +2,7 @@
 verified: 2026-10-19
 review_after: 2027-01-19
 topics: [dependencies, dependabot, site-release]
-references: [.npmrc, .nvmrc, .github/dependabot.yml, package.json, package-lock.json, .github/workflows/ci.yml, docs/runbooks/product-demo.md]
+references: [.npmrc, .nvmrc, .github/dependabot.yml, package.json, package-lock.json, .github/workflows/ci.yml, docs/product-demo.md]
 ---
 
 # Site dependency updates
